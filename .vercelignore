@@ -4,5 +4,5 @@ README.md
 CSC-quiz.md
 local-preview.mjs
 .env*
-tests/
+/tests/
 Question pools/
