@@ -16,6 +16,11 @@ Uploaded question pools, test links, and submissions use private Vercel Blob sto
 
 Candidates receive questions without answer keys. The server grades submissions and stores the correct answers for administrator review. The assessment remains browser-based and is not a proctored testing system; use fictional training examples and treat pool files as confidential.
 
+## Future things to add
+
+- **Details to ask from the user:** decide which candidate details should be collected for each audience or assessment campaign.
+- **Security enhancements:** strengthen brute-force protection and improve visibility-change and fullscreen event review. A browser cannot reliably prevent switching to other apps, but it can report when the assessment tab becomes hidden.
+
 ## Merge large question pools
 
 AI chats may not reliably produce a very large pool (for example, 300 questions) in one reply. Generate the pool in several parts, then combine them with the dependency-free `merge-pools.mjs` script (Node.js 18 or newer). The script checks questions against the BankShield import format and writes one file to upload in the admin portal.

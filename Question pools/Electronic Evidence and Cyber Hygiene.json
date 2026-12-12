@@ -1,0 +1,968 @@
+
+{
+  "name": "Electronic Evidence and Cyber Hygiene: Judicial Assessment (India)",
+  "questionCount": 60,
+  "timeLimitMinutes": 60,
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Bharatiya Sakshya Adhiniyam",
+      "type": "single",
+      "prompt": "Which law governs the admissibility of electronic and digital records as evidence in proceedings governed by the current Indian evidence framework?",
+      "options": [
+        "Information Technology Act, 2000 alone",
+        "Bharatiya Sakshya Adhiniyam, 2023",
+        "Bharatiya Nyaya Sanhita, 2023",
+        "Bharatiya Nagarik Suraksha Sanhita, 2023 alone"
+      ],
+      "answer": 1,
+      "explanation": "The Bharatiya Sakshya Adhiniyam, 2023 (BSA) governs the law of evidence, including electronic and digital records. The IT Act also contains relevant provisions but is not a substitute for the evidence law.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 2,
+      "topic": "BSA Section 61",
+      "type": "single",
+      "prompt": "What is the central principle of Section 61 of the Bharatiya Sakshya Adhiniyam, 2023?",
+      "options": [
+        "Electronic records can never be primary evidence",
+        "Electronic records are inadmissible unless printed",
+        "An electronic or digital record cannot be denied admissibility merely because it is electronic or digital",
+        "Every electronic record is automatically presumed authentic"
+      ],
+      "answer": 2,
+      "explanation": "Section 61 recognises that an electronic or digital record cannot be denied admissibility solely because of its electronic or digital form, subject to the provisions governing proof and admissibility.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 3,
+      "topic": "BSA Section 63",
+      "type": "single",
+      "prompt": "Which provision of the Bharatiya Sakshya Adhiniyam specifically addresses the admissibility of electronic records produced from computers and communication devices?",
+      "options": [
+        "Section 12",
+        "Section 35",
+        "Section 63",
+        "Section 105"
+      ],
+      "answer": 2,
+      "explanation": "Section 63 deals with the admissibility of electronic records and lays down conditions and certification requirements for specified computer outputs.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 4,
+      "topic": "Electronic Evidence",
+      "type": "single",
+      "prompt": "A printed copy of an email is presented in court. Which statement is most accurate?",
+      "options": [
+        "The printout is automatically conclusive proof of the email's truth",
+        "The printout must be assessed under the applicable rules for proving electronic records",
+        "Printed emails are never admissible",
+        "The printout automatically proves who sent the email"
+      ],
+      "answer": 1,
+      "explanation": "A printout may be a computer output. Its admissibility and evidentiary value must be assessed under the applicable provisions, including Section 63 where relevant. A printout alone does not conclusively establish authorship or truth.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 5,
+      "topic": "Electronic Evidence",
+      "type": "single",
+      "prompt": "What does the term metadata generally refer to in a digital file?",
+      "options": [
+        "Only the visible text in the file",
+        "Information describing the file, such as creation time, modification time or authoring details",
+        "The password used to open the file",
+        "A legally certified statement about the file"
+      ],
+      "answer": 1,
+      "explanation": "Metadata is information about a digital file or record. It may include timestamps, file properties, device information and other contextual details, depending on the format and system.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 6,
+      "topic": "Digital Forensics",
+      "type": "single",
+      "prompt": "What is the primary purpose of calculating a cryptographic hash of a digital evidence file?",
+      "options": [
+        "To encrypt the file for confidentiality",
+        "To identify the person who created the file",
+        "To help verify whether the file has changed",
+        "To recover deleted information"
+      ],
+      "answer": 2,
+      "explanation": "A cryptographic hash produces a fixed-length value from data. Comparing hashes can help establish whether the data has changed between two points in time.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 7,
+      "topic": "Chain of Custody",
+      "type": "single",
+      "prompt": "What is the main purpose of maintaining a chain-of-custody record for electronic evidence?",
+      "options": [
+        "To prove that the accused committed the offence",
+        "To document who handled the evidence and when",
+        "To replace the need for forensic examination",
+        "To establish that the contents of a device are true"
+      ],
+      "answer": 1,
+      "explanation": "A chain-of-custody record documents the handling, transfer, storage and examination of evidence. It assists the court in evaluating continuity and integrity.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 8,
+      "topic": "CCTV Evidence",
+      "type": "single",
+      "prompt": "A CCTV recording is submitted in court. Which issue should be considered when evaluating it?",
+      "options": [
+        "Only the size of the video file",
+        "Whether the footage is relevant and whether its source, integrity and timing can be assessed",
+        "Only whether the video can be played on a mobile phone",
+        "Whether the footage contains audio"
+      ],
+      "answer": 1,
+      "explanation": "Relevant considerations include the source and continuity of the recording, possible alteration, timestamp reliability, completeness and applicable requirements for proving the electronic record.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 9,
+      "topic": "Email Evidence",
+      "type": "single",
+      "prompt": "Which part of an email is particularly useful when investigating its technical route and delivery details?",
+      "options": [
+        "The font colour",
+        "The email header",
+        "The signature image",
+        "The subject line alone"
+      ],
+      "answer": 1,
+      "explanation": "Email headers can contain routing information, timestamps, originating infrastructure and authentication results. They should be interpreted carefully and in context.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 10,
+      "topic": "Digital Evidence Preservation",
+      "type": "single",
+      "prompt": "What is generally the safest initial approach when a device containing potentially relevant digital evidence is seized?",
+      "options": [
+        "Browse through all files immediately",
+        "Preserve and document the device and arrange appropriate forensic handling",
+        "Delete unnecessary files to save storage",
+        "Reset the device to prevent access"
+      ],
+      "answer": 1,
+      "explanation": "The device should be documented and preserved, with handling appropriate to its condition and the circumstances. Uncontrolled access or changes may affect evidence.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 11,
+      "topic": "Digital Signatures",
+      "type": "single",
+      "prompt": "What is the principal function of a digital signature based on a public-key cryptographic system?",
+      "options": [
+        "To guarantee that the signed document is factually true",
+        "To help verify the signer's association with the signature and detect changes to signed data",
+        "To prevent the document from ever being copied",
+        "To prove that the signer personally read every page"
+      ],
+      "answer": 1,
+      "explanation": "A digital signature can support verification of integrity and the relationship between a signature and its signatory. It does not independently establish the truth of the document's contents.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 12,
+      "topic": "Electronic Communications",
+      "type": "single",
+      "prompt": "A screenshot of a messaging conversation is produced as evidence. What is an important limitation of relying on the screenshot alone?",
+      "options": [
+        "Screenshots cannot contain text",
+        "It may not reveal the complete conversation, underlying source data or whether content was altered",
+        "Screenshots are always encrypted",
+        "It automatically identifies the person holding the phone"
+      ],
+      "answer": 1,
+      "explanation": "A screenshot is a visual representation of information. It may omit context and does not by itself establish the authenticity, completeness or authorship of the underlying conversation.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 13,
+      "topic": "Cyber Hygiene",
+      "type": "single",
+      "prompt": "What is phishing?",
+      "options": [
+        "A method of securely backing up files",
+        "A deceptive attempt to obtain information or induce an unsafe action",
+        "A routine software update",
+        "A technique for encrypting court records"
+      ],
+      "answer": 1,
+      "explanation": "Phishing uses deceptive messages, websites or communications to trick people into revealing information, transferring money or taking unsafe actions.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 14,
+      "topic": "Password Security",
+      "type": "single",
+      "prompt": "Which password practice is safest for an official account?",
+      "options": [
+        "Using the same password for every account",
+        "Using a short password based on a person's name",
+        "Using a long, unique password for each important account",
+        "Sharing the password with colleagues for convenience"
+      ],
+      "answer": 2,
+      "explanation": "Long, unique passwords reduce the risk that a compromise of one account will expose other accounts. A trusted password manager can help manage them.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 15,
+      "topic": "Multi-Factor Authentication",
+      "type": "single",
+      "prompt": "What is the main benefit of multi-factor authentication?",
+      "options": [
+        "It removes the need for passwords in every situation",
+        "It adds another verification factor beyond a password",
+        "It guarantees that a device cannot be infected",
+        "It automatically encrypts all stored documents"
+      ],
+      "answer": 1,
+      "explanation": "Multi-factor authentication requires more than one type of verification, making unauthorised access harder if a password is compromised.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 16,
+      "topic": "Device Security",
+      "type": "single",
+      "prompt": "Why should operating systems and applications on official devices be updated regularly?",
+      "options": [
+        "Updates always increase internet speed",
+        "Updates can fix security vulnerabilities and software defects",
+        "Updates make passwords unnecessary",
+        "Updates prevent every form of cyberattack"
+      ],
+      "answer": 1,
+      "explanation": "Security updates often correct vulnerabilities that attackers could otherwise exploit. Updates should be obtained through trusted channels.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 17,
+      "topic": "Safe Browsing",
+      "type": "single",
+      "prompt": "You receive a link claiming to provide urgent access to an official court document. What is the safest response?",
+      "options": [
+        "Open it immediately because it mentions a court",
+        "Verify the sender and access the document through a known official website or channel",
+        "Forward it to all colleagues",
+        "Enter your official password to check whether it is genuine"
+      ],
+      "answer": 1,
+      "explanation": "Unexpected links should be verified independently. A familiar name or official-looking message does not establish that a link is genuine.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 18,
+      "topic": "Ransomware",
+      "type": "single",
+      "prompt": "What does ransomware typically do?",
+      "options": [
+        "Improves the performance of a computer",
+        "Encrypts or otherwise blocks access to data and demands payment",
+        "Creates automatic secure backups",
+        "Verifies digital signatures"
+      ],
+      "answer": 1,
+      "explanation": "Ransomware commonly denies access to data or systems, often through encryption, and demands payment. Some variants also steal data.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 19,
+      "topic": "Mobile Security",
+      "type": "single",
+      "prompt": "Which practice best protects sensitive information on an official mobile phone?",
+      "options": [
+        "Installing applications from any website",
+        "Keeping the device locked and installing applications only from trusted sources",
+        "Disabling all security updates",
+        "Sharing the device unlock PIN with visitors"
+      ],
+      "answer": 1,
+      "explanation": "A screen lock, trusted application sources and timely updates reduce common mobile security risks.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 20,
+      "topic": "Data Privacy",
+      "type": "single",
+      "prompt": "Which practice best reflects the principle of limiting access to sensitive case information?",
+      "options": [
+        "Allowing all staff to access every case file",
+        "Providing access only to persons who require it for their authorised duties",
+        "Sending case files to personal email accounts",
+        "Keeping passwords in a shared public document"
+      ],
+      "answer": 1,
+      "explanation": "Access should be limited according to official responsibilities and legitimate need. This reduces unnecessary exposure of sensitive information.",
+      "difficulty": "Basic",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 21,
+      "topic": "BSA Section 63",
+      "type": "single",
+      "prompt": "Under Section 63 of the Bharatiya Sakshya Adhiniyam, what is the role of the prescribed certificate when a qualifying computer output is submitted?",
+      "options": [
+        "It automatically proves the truth of every statement in the record",
+        "It supports compliance with the statutory requirements for admissibility of the computer output",
+        "It replaces the need to identify the source of the record",
+        "It conclusively proves the identity of the person who created the record"
+      ],
+      "answer": 1,
+      "explanation": "The certificate is part of the statutory framework for proving qualifying electronic records. It does not automatically establish authorship or the truth of the contents.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 22,
+      "topic": "BSA Section 63",
+      "type": "single",
+      "prompt": "A party produces a computer-generated document but provides no certificate where Section 63 requires one. What is the most appropriate judicial approach?",
+      "options": [
+        "Assume the document is genuine because it is computer-generated",
+        "Examine compliance with the applicable statutory requirements and the procedural circumstances",
+        "Treat every computer-generated document as forged",
+        "Ignore the issue because electronic records are recognised by law"
+      ],
+      "answer": 1,
+      "explanation": "Recognition of electronic records does not remove the applicable requirements for proving them. The court should assess the relevant statutory and procedural provisions rather than assume genuineness or forgery.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 23,
+      "topic": "Electronic Evidence",
+      "type": "single",
+      "prompt": "A party produces an electronic record along with the required certificate. What does the certificate, by itself, establish?",
+      "options": [
+        "That every statement in the record is true",
+        "That the accused authored the record",
+        "It addresses specified statutory conditions and particulars, but does not automatically prove every disputed fact",
+        "That the record cannot be challenged by the opposing party"
+      ],
+      "answer": 2,
+      "explanation": "A certificate addresses the statutory requirements for the electronic record. Questions of authorship, context, reliability and evidentiary weight may still require examination.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 24,
+      "topic": "Digital Forensics",
+      "type": "single",
+      "prompt": "A forensic examiner calculates a SHA-256 hash of a seized storage device and later obtains the same hash from the forensic image. What is the strongest inference?",
+      "options": [
+        "The device owner created every file on the device",
+        "The forensic image is consistent with the hashed source data for the comparison performed",
+        "The device has never been used by another person",
+        "Every file on the device is legally admissible"
+      ],
+      "answer": 1,
+      "explanation": "Matching hashes support the integrity of the compared data. They do not establish who created the files, whether the contents are true or whether all other evidentiary requirements are met.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 25,
+      "topic": "Digital Forensics",
+      "type": "single",
+      "prompt": "Why is a forensic image of a storage device generally preferred over examining the original device directly?",
+      "options": [
+        "It guarantees that all deleted files will be recovered",
+        "It permits examination while helping preserve the original evidence",
+        "It proves who used the device",
+        "It removes the need for documentation"
+      ],
+      "answer": 1,
+      "explanation": "A properly acquired forensic image allows examination of a copy while helping preserve the original. Acquisition methods, write protection and documentation remain important.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 26,
+      "topic": "Chain of Custody",
+      "type": "single",
+      "prompt": "An evidence seal is found damaged when a digital storage device reaches the forensic laboratory. What should the receiving personnel do?",
+      "options": [
+        "Ignore the damage if the device powers on",
+        "Document the condition, notify the appropriate authority and preserve the packaging and records",
+        "Replace the seal without recording the damage",
+        "Immediately erase the device"
+      ],
+      "answer": 1,
+      "explanation": "Any irregularity in packaging or sealing should be documented and escalated. The circumstances should be considered when evaluating continuity and integrity.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 27,
+      "topic": "CCTV Evidence",
+      "type": "single",
+      "prompt": "A CCTV system displays a time that is seven minutes ahead of the actual time. What is the most appropriate way to address this issue?",
+      "options": [
+        "Assume the displayed time is correct",
+        "Document the discrepancy and assess it using reliable reference information",
+        "Delete the footage",
+        "Change the displayed time and treat the original footage as corrected"
+      ],
+      "answer": 1,
+      "explanation": "Clock discrepancies should be recorded and evaluated using reliable reference points. The original footage and its timestamps should be preserved.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 28,
+      "topic": "Email Evidence",
+      "type": "single",
+      "prompt": "An email contains a sender address that appears familiar. Why is that alone insufficient to establish its origin?",
+      "options": [
+        "Email addresses are never reliable",
+        "Sender information can be spoofed or an account can be compromised",
+        "All email messages are anonymous",
+        "Email headers cannot contain technical information"
+      ],
+      "answer": 1,
+      "explanation": "A visible sender address does not conclusively establish the actual sender. Header analysis, account security information and other corroborating evidence may be relevant.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 29,
+      "topic": "Mobile Device Evidence",
+      "type": "single",
+      "prompt": "Why can switching on a seized mobile phone affect potential digital evidence?",
+      "options": [
+        "It always deletes the phone's photographs",
+        "The device may connect to networks, synchronise data, receive commands or alter stored information",
+        "It automatically creates a forensic image",
+        "It permanently disables encryption"
+      ],
+      "answer": 1,
+      "explanation": "A powered device may communicate with networks or perform background operations. Handling and isolation decisions should be made by trained personnel based on the device and circumstances.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 30,
+      "topic": "Cloud Evidence",
+      "type": "single",
+      "prompt": "Why may obtaining evidence directly from a cloud service provider be important?",
+      "options": [
+        "Cloud providers always retain every deleted record forever",
+        "Provider-held records may contain account, access, audit or server-side information not available on a local device",
+        "Cloud records are automatically conclusive evidence",
+        "A cloud provider can identify the human user with certainty in every case"
+      ],
+      "answer": 1,
+      "explanation": "Provider-held information may supply records that are unavailable on a local device. Its availability, retention, authenticity and legal acquisition must be assessed.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 31,
+      "topic": "AI and Deepfakes",
+      "type": "single",
+      "prompt": "A video appears to show a public official making a statement, but the opposing party alleges that it is AI-generated. What is the most appropriate approach?",
+      "options": [
+        "Accept the video because it looks realistic",
+        "Reject it automatically because AI-generated media can exist",
+        "Assess provenance, technical examination, contextual evidence and other relevant material",
+        "Rely only on the video's file name"
+      ],
+      "answer": 2,
+      "explanation": "Neither visual realism nor the possibility of AI manipulation resolves authenticity. A balanced assessment should consider technical and contextual evidence.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 32,
+      "topic": "Digital Evidence Evaluation",
+      "type": "single",
+      "prompt": "A messaging screenshot is consistent with a witness's account, but the original device is unavailable. What should the court consider?",
+      "options": [
+        "The screenshot must be accepted as conclusive",
+        "The screenshot must always be excluded",
+        "The applicable proof requirements, surrounding circumstances, corroboration and limitations of the material",
+        "Only the resolution of the screenshot"
+      ],
+      "answer": 2,
+      "explanation": "The court should consider admissibility requirements and evidentiary weight separately, taking account of the missing source device and any corroborating material.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 33,
+      "topic": "BSA and Expert Evidence",
+      "type": "single",
+      "prompt": "What is the proper role of a digital forensic expert when examining a disputed electronic record?",
+      "options": [
+        "To decide whether the accused is guilty",
+        "To explain relevant technical methods, findings and limitations to the court",
+        "To replace the court's assessment of admissibility",
+        "To decide the credibility of every witness"
+      ],
+      "answer": 1,
+      "explanation": "An expert assists the court on technical matters within the expert's competence. The court retains responsibility for deciding admissibility, weight and ultimate issues.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 34,
+      "topic": "Electronic Evidence and Privacy",
+      "type": "single",
+      "prompt": "A request is made to examine the entire contents of a person's mobile phone in a case involving a single disputed message. What should be considered?",
+      "options": [
+        "The entire phone must always be examined",
+        "The request should be assessed for relevance, necessity, scope and privacy implications",
+        "Privacy is irrelevant once a phone is seized",
+        "The phone should be searched only for photographs"
+      ],
+      "answer": 1,
+      "explanation": "Digital devices may contain extensive private information. The scope of examination should be justified and appropriately limited, subject to applicable law and the circumstances.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 35,
+      "topic": "BNSS Section 105",
+      "type": "single",
+      "prompt": "What is the significance of Section 105 of the Bharatiya Nagarik Suraksha Sanhita, 2023?",
+      "options": [
+        "It creates a general rule that all electronic records are admissible",
+        "It provides for audio-video recording of specified search and seizure processes",
+        "It governs the appointment of every digital forensic expert",
+        "It replaces the certificate requirements under the BSA"
+      ],
+      "answer": 1,
+      "explanation": "Section 105 concerns audio-video recording of specified processes relating to search and seizure, including preparation and signing of the relevant list of seized items and witness signatures.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 36,
+      "topic": "Digital Evidence Preservation",
+      "type": "single",
+      "prompt": "A forensic report states that a file was deleted from a computer. Which conclusion is justified by that finding alone?",
+      "options": [
+        "The accused deleted the file",
+        "The file was necessarily deleted with criminal intent",
+        "The examination identified evidence of deletion, but attribution and intent require further evidence",
+        "The deleted file's contents are automatically admissible"
+      ],
+      "answer": 2,
+      "explanation": "Evidence of deletion does not by itself identify the person responsible or establish intent. User activity, system behaviour and other evidence may need examination.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 37,
+      "topic": "Digital Evidence and IP Addresses",
+      "type": "single",
+      "prompt": "An investigation identifies an IP address associated with an online transaction. What does this information establish most directly?",
+      "options": [
+        "The identity of the human who made the transaction",
+        "A network address associated with the relevant connection, subject to technical and contextual limitations",
+        "The exact physical location of the user in every case",
+        "That the transaction was authorised"
+      ],
+      "answer": 1,
+      "explanation": "An IP address may identify a network connection or endpoint. NAT, shared networks, dynamic allocation, VPNs and other factors can complicate attribution to an individual.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 38,
+      "topic": "Cyber Hygiene",
+      "type": "single",
+      "prompt": "You receive an unexpected attachment from a known colleague, but the message contains unusual language and asks you to enable macros. What should you do?",
+      "options": [
+        "Enable macros because the sender is known",
+        "Verify the request through a separate trusted channel before opening or enabling anything",
+        "Forward the attachment to personal email",
+        "Disable antivirus software before opening it"
+      ],
+      "answer": 1,
+      "explanation": "A known account may be compromised or spoofed. Unexpected attachments and requests to enable macros should be verified independently.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 39,
+      "topic": "Cyber Hygiene",
+      "type": "single",
+      "prompt": "A colleague receives a message asking for an urgent one-time password to prevent an account from being blocked. What is the safest response?",
+      "options": [
+        "Share the OTP if the message uses an official logo",
+        "Share the OTP only with a senior colleague",
+        "Do not disclose the OTP and verify the request through an official channel",
+        "Post the OTP in the office group for verification"
+      ],
+      "answer": 2,
+      "explanation": "An OTP is an authentication secret. It should not be shared with another person, even when a message appears urgent or official.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 40,
+      "topic": "Cyber Hygiene",
+      "type": "single",
+      "prompt": "What is the safest way to handle a USB drive found in a court office?",
+      "options": [
+        "Connect it to an official computer to identify its owner",
+        "Connect it to a personal laptop first",
+        "Hand it over through the authorised process without connecting it to a device",
+        "Copy all files to a shared drive"
+      ],
+      "answer": 2,
+      "explanation": "Unknown USB devices may contain malicious software. They should not be connected to official or personal systems merely to identify their contents.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 41,
+      "topic": "Cyber Hygiene",
+      "type": "single",
+      "prompt": "Why is using public Wi-Fi for sensitive official work risky?",
+      "options": [
+        "Public Wi-Fi always deletes files",
+        "The network may be insecure or malicious, creating opportunities for interception or deception",
+        "Public Wi-Fi automatically reveals every password",
+        "Public Wi-Fi prevents the use of encrypted websites"
+      ],
+      "answer": 1,
+      "explanation": "Untrusted networks can expose users to rogue access points, interception attempts and other risks. Official security policies and approved secure connections should be followed.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 42,
+      "topic": "Cyber Hygiene",
+      "type": "single",
+      "prompt": "A staff member accidentally sends a confidential case document to the wrong recipient. What should be done first?",
+      "options": [
+        "Delete the sent email and assume the issue is resolved",
+        "Report the incident promptly through the prescribed official channel",
+        "Ask the recipient to forward the document to others",
+        "Ignore the incident if the recipient is known"
+      ],
+      "answer": 1,
+      "explanation": "Prompt reporting allows the responsible team to assess exposure and take appropriate containment and notification steps. Deleting the sender's copy does not undo delivery.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 43,
+      "topic": "Cyber Hygiene",
+      "type": "single",
+      "prompt": "Which backup arrangement offers better resilience against ransomware?",
+      "options": [
+        "A single backup permanently connected with full write access to the main computer",
+        "Regular backups that include a protected or offline copy and are periodically tested",
+        "A copy stored only in the same folder as the original",
+        "A backup that is never checked or tested"
+      ],
+      "answer": 1,
+      "explanation": "Protected or offline backups can reduce the chance that ransomware affects both the original data and its backups. Restoration should be tested.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 44,
+      "topic": "Cyber Hygiene",
+      "type": "single",
+      "prompt": "A browser displays a certificate warning while opening a website used for official work. What should the user do?",
+      "options": [
+        "Ignore the warning and proceed",
+        "Enter credentials and check whether the website works",
+        "Stop and verify the website and connection through the appropriate IT channel",
+        "Disable browser security checks permanently"
+      ],
+      "answer": 2,
+      "explanation": "A certificate warning may indicate a misconfiguration, interception or an unsafe connection. It should not be bypassed casually, especially for sensitive official work.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 45,
+      "topic": "Cyber Hygiene",
+      "type": "single",
+      "prompt": "What is the main security risk of granting administrator privileges to every user of an office computer?",
+      "options": [
+        "It makes the screen brighter",
+        "It increases the potential impact of mistakes or compromised accounts",
+        "It prevents software updates",
+        "It automatically encrypts every file"
+      ],
+      "answer": 1,
+      "explanation": "Excessive privileges allow malicious software or compromised accounts to make more extensive changes. Users should have only the access needed for their duties.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 46,
+      "topic": "Cyber Hygiene",
+      "type": "single",
+      "prompt": "A caller claims to be from technical support and asks an employee to install remote-access software and disclose a verification code. What is the safest response?",
+      "options": [
+        "Comply because the caller knows the employee's name",
+        "Install the software and then verify the caller",
+        "Decline and contact the official IT support channel independently",
+        "Share the code but do not share the password"
+      ],
+      "answer": 2,
+      "explanation": "This is a common social-engineering pattern. The employee should independently verify the request and should not disclose authentication codes or grant unauthorised remote access.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 47,
+      "topic": "Cyber Hygiene",
+      "type": "single",
+      "prompt": "Why should official documents not be uploaded to an unapproved online AI or file-conversion service?",
+      "options": [
+        "Such services cannot process documents",
+        "The information may be disclosed, retained or processed outside authorised controls",
+        "All online services automatically delete uploaded data",
+        "Uploading always removes metadata"
+      ],
+      "answer": 1,
+      "explanation": "Unapproved services may process or retain sensitive information under terms and controls that are not authorised for official data. Approved tools and policies should be followed.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 48,
+      "topic": "Cyber Hygiene",
+      "type": "single",
+      "prompt": "An employee receives an unexpected MFA approval notification despite not attempting to log in. What should the employee do?",
+      "options": [
+        "Approve it to clear the notification",
+        "Ignore repeated notifications indefinitely",
+        "Deny the request and report the activity through the official security channel",
+        "Share the notification with an unknown caller"
+      ],
+      "answer": 2,
+      "explanation": "Unexpected MFA prompts may indicate that someone knows the password and is attempting to access the account. The request should be denied and reported.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 49,
+      "topic": "Cyber Hygiene",
+      "type": "single",
+      "prompt": "Which action is most appropriate before disposing of an official computer or storage device?",
+      "options": [
+        "Delete visible files and hand it over",
+        "Follow the authorised sanitisation and disposal process",
+        "Remove the desktop shortcuts",
+        "Format the device using an unverified utility"
+      ],
+      "answer": 1,
+      "explanation": "Official devices may contain recoverable data. Sanitisation should follow an authorised process appropriate to the device and data sensitivity, with documentation.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 50,
+      "topic": "Cyber Hygiene",
+      "type": "single",
+      "prompt": "An employee suspects that their official account has been compromised. Which response is most appropriate?",
+      "options": [
+        "Continue using the account until work is complete",
+        "Report the incident promptly and follow the prescribed account-security instructions",
+        "Delete all emails from the account",
+        "Send the password to colleagues so they can investigate"
+      ],
+      "answer": 1,
+      "explanation": "Prompt reporting enables the responsible team to investigate, secure the account and assess possible exposure. The user should preserve relevant information and follow official instructions.",
+      "difficulty": "Intermediate",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 51,
+      "topic": "BSA and Electronic Records",
+      "type": "single",
+      "prompt": "A party produces a printout of a database entry and argues that it is primary evidence merely because it was generated by a computer. Which approach is most accurate?",
+      "options": [
+        "Every printout is automatically primary evidence",
+        "The classification and proof of the record must be assessed under the BSA provisions, including the relevant rules for electronic records",
+        "A printout can never be considered evidence",
+        "The database operator's job title determines whether it is primary evidence"
+      ],
+      "answer": 1,
+      "explanation": "The BSA contains specific provisions concerning primary and secondary evidence and electronic records. The court must assess the nature of the record and the applicable statutory provisions rather than rely on the fact that it was computer-generated.",
+      "difficulty": "Advanced",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 52,
+      "topic": "BSA and Electronic Records",
+      "type": "single",
+      "prompt": "A party relies on an electronic record stored across multiple servers and presents a certificate describing only one component of the system. What is the most important issue to examine?",
+      "options": [
+        "Whether the certificate uses technical language",
+        "Whether the certificate and supporting material adequately address the relevant electronic record and statutory particulars",
+        "Whether the servers are manufactured by the same company",
+        "Whether the record can be printed in colour"
+      ],
+      "answer": 1,
+      "explanation": "The court should examine whether the certificate and supporting evidence address the relevant record, system and statutory requirements. Complex infrastructure may require careful explanation of the record's source and production.",
+      "difficulty": "Advanced",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 53,
+      "topic": "BSA and Expert Evidence",
+      "type": "single",
+      "prompt": "A forensic expert reports that a file's metadata is consistent with creation on a particular date. The opposing party disputes the accuracy of the device clock. What should the court consider?",
+      "options": [
+        "Metadata timestamps are always conclusive",
+        "The expert's conclusion should be assessed alongside clock settings, system behaviour, corroborating records and limitations",
+        "The timestamp should automatically be discarded",
+        "The file name alone resolves the dispute"
+      ],
+      "answer": 1,
+      "explanation": "Metadata can be altered or affected by system configuration, clock errors and file operations. Its reliability should be assessed in context and, where possible, corroborated.",
+      "difficulty": "Advanced",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 54,
+      "topic": "Digital Forensics",
+      "type": "single",
+      "prompt": "A forensic image has a matching hash to the acquired source image, but the acquisition notes do not record whether the source device was write-protected. What is the most accurate assessment?",
+      "options": [
+        "The matching hash proves that no alteration occurred during any stage",
+        "The matching hash supports integrity of the compared images, while acquisition documentation and possible source changes still require assessment",
+        "The matching hash proves who operated the device",
+        "The absence of a write-protection note automatically proves fabrication"
+      ],
+      "answer": 1,
+      "explanation": "Hash comparison supports integrity between the compared data sets. It does not independently establish that the source was unchanged before acquisition or that every acquisition step was properly controlled.",
+      "difficulty": "Advanced",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 55,
+      "topic": "Electronic Evidence and Attribution",
+      "type": "single",
+      "prompt": "A login record shows that an account was accessed from a particular IP address. The account holder denies making the access. Which conclusion is most defensible?",
+      "options": [
+        "The account holder must have performed the login",
+        "The IP address conclusively identifies the person",
+        "The record supports an access event associated with the account and network address, but attribution requires further assessment",
+        "The login record has no evidentiary relevance"
+      ],
+      "answer": 2,
+      "explanation": "Account access and IP records may be relevant but do not necessarily identify the human operator. Shared devices, compromised credentials, network translation and other factors may affect attribution.",
+      "difficulty": "Advanced",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 56,
+      "topic": "AI and Deepfakes",
+      "type": "single",
+      "prompt": "A voice recording is alleged to be an AI-generated imitation of a witness. Which combination would provide a stronger basis for evaluating the allegation?",
+      "options": [
+        "The recording's file name and the claimant's confidence",
+        "The recording's appearance in a messaging application",
+        "Technical examination, source and transmission history, contextual evidence and relevant witness or expert testimony",
+        "A statement that the voice sounds familiar"
+      ],
+      "answer": 2,
+      "explanation": "Synthetic audio allegations require a contextual and technical assessment. No single indicator, including apparent voice similarity or a file label, conclusively establishes authenticity.",
+      "difficulty": "Advanced",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 57,
+      "topic": "Electronic Evidence and Privacy",
+      "type": "single",
+      "prompt": "A request seeks location history and private communications from a person's device for a limited period. What is the most appropriate judicial consideration?",
+      "options": [
+        "Order unrestricted extraction because the data is digital",
+        "Assess relevance, necessity, proportionality, legal authority and safeguards for unrelated private information",
+        "Reject all requests involving location data",
+        "Permit access only if the device owner agrees, regardless of legal authority"
+      ],
+      "answer": 1,
+      "explanation": "Digital searches can expose extensive private information. The scope and safeguards should be assessed under applicable law, including relevance, necessity and proportionality.",
+      "difficulty": "Advanced",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 58,
+      "topic": "Cyber Incident Response",
+      "type": "single",
+      "prompt": "An official workstation displays a ransomware note and files appear inaccessible. Which response is most appropriate?",
+      "options": [
+        "Pay the ransom immediately",
+        "Continue using the workstation to identify affected files",
+        "Follow the incident-response procedure, promptly alert the authorised IT/security team and avoid actions that could destroy evidence",
+        "Delete the ransom note and restart repeatedly"
+      ],
+      "answer": 2,
+      "explanation": "A suspected ransomware incident requires prompt escalation and controlled containment. Unplanned actions may spread the incident or destroy useful evidence. Payment should not be treated as an automatic solution.",
+      "difficulty": "Advanced",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 59,
+      "topic": "Cyber Hygiene and Social Engineering",
+      "type": "single",
+      "prompt": "An employee receives a video call from someone who appears to be a senior judge and requests an urgent transfer of confidential files. The request is unusual. What is the safest response?",
+      "options": [
+        "Comply because the person's face and voice are recognisable",
+        "Verify the request through an independent, established official channel before taking action",
+        "Send the files to a personal account first",
+        "Ask the caller to send a second video"
+      ],
+      "answer": 1,
+      "explanation": "Deepfake technology and account compromise can be used to impersonate trusted individuals. Unusual or sensitive requests should be independently verified through established channels.",
+      "difficulty": "Advanced",
+      "formatLabel": "Single choice"
+    },
+    {
+      "id": 60,
+      "topic": "Digital Evidence and Judicial Evaluation",
+      "type": "single",
+      "prompt": "Two electronic copies of a disputed conversation contain identical text, but one was obtained from a device and the other from a cloud account. What is the most appropriate approach?",
+      "options": [
+        "Treat both copies as conclusive proof of authorship",
+        "Assume the cloud copy is always more reliable",
+        "Examine their respective sources, acquisition methods, integrity, context and applicable proof requirements",
+        "Reject both because electronic copies can be duplicated"
+      ],
+      "answer": 2,
+      "explanation": "Identical content does not resolve questions of provenance, authorship or completeness. Each source and method of acquisition should be evaluated under the applicable evidentiary framework.",
+      "difficulty": "Advanced",
+      "formatLabel": "Single choice"
+    }
+  ]
+}
