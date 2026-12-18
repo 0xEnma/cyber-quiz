@@ -47,3 +47,13 @@ It validates required fields, question types, difficulty, answer indexes, and br
 After merging, the script reports counts by source file, type, difficulty, and topic. It warns if more than half of the single-choice answers use the same option position. The checks validate file structure, not the question content or answer correctness; review the merged pool before using it in an assessment.
 
 Typical workflow: generate around 50 questions per part with the question-pool prompt, save each response as JSON (the first part is the full pool object), merge the parts, then upload the output under **Question pools** in the admin portal.
+
+## Custom candidate details
+
+In **Admin > Test Access**, add up to eight fields while generating a test link. Full name and work email always appear first. The fixed field types are short text, dropdown, number, date, phone, and consent checkbox. Each field can use half or full width. Quick-add presets include Phone, Employee ID, Organisation, Designation, Branch, and Gender. A live preview shows the order and layout.
+
+Phone fields combine a country selector and number input. India (+91) is the default, and administrators can choose another default for each link. Phone numbers are validated with `libphonenumber-js` in the browser and on the server and stored with country, dial code, national number, and canonical E.164 value.
+
+For a roster, select a CSV in **Test Access** with `full_name,email` columns and an optional `employee_id` column. The portal creates a separate link per person; the roster name and email are prefilled and locked. Employee IDs are added as a locked candidate field when present. Roster uploads support up to 500 people per request, and email addresses and non-empty employee IDs must be unique.
+
+New links save their own field schema. Candidate values are validated on the server, shown with their result, and included in the Excel export. Candidates must also confirm their details and acknowledge that they are completing the assessment themselves.

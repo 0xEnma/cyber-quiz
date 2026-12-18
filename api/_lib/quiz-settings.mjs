@@ -3,7 +3,7 @@ import { randomUUID } from 'node:crypto';
 
 const SETTINGS_PREFIX = 'bankshield/settings/quiz-config-';
 export const DEFAULT_QUIZ_SETTINGS = Object.freeze({ questionCount: 25, timeLimitMinutes: 15 });
-export const MAX_QUESTIONS = 93;
+export const MAX_QUESTIONS = 2000;
 
 function validSettings(value) {
   return value && Number.isInteger(value.questionCount) && value.questionCount >= 5 && value.questionCount <= MAX_QUESTIONS &&

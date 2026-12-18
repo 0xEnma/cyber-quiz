@@ -13,34 +13,51 @@
     fontIncrease: 'फ़ॉन्ट आकार बढ़ाएँ',
     fontDecrease: 'फ़ॉन्ट आकार घटाएँ',
     fontReset: 'फ़ॉन्ट आकार सामान्य करें',
+    footReady: 'आपके उत्तर और अंक इस स्क्रीन पर नहीं दिखाए जाएँगे।',
+    footNoCode: 'मूल्यांकन लोड करने के लिए व्यवस्थापक द्वारा दिया गया सुरक्षित लिंक खोलें।',
+    footnoteText: 'गोपनीयता: इस स्क्रीन पर उत्तर और अंक नहीं दिखाए जाते।',
+    sidePTimer: 'समय समाप्त होने पर मूल्यांकन अपने आप जमा हो जाएगा। समय सीमा: {minutes} मिनट।',
+    customFieldRequired: '{label} का उत्तर देना आवश्यक है।',
+    assessmentAck: 'मैं पुष्टि करता/करती हूँ कि ये विवरण सही हैं और मैं स्वयं यह मूल्यांकन दे रहा/रही हूँ।',
+    dataUseLink: 'डेटा उपयोग की सूचना पढ़ें',
+    dataUseTitle: 'डेटा उपयोग की सूचना',
+    dataUseBody: 'आपका नाम, कार्य ईमेल, माँगे गए अतिरिक्त विवरण और मूल्यांकन के उत्तर प्रशासन और रिपोर्टिंग के लिए एकत्र किए जाते हैं। अधिकृत व्यवस्थापक इन्हें देख सकते हैं।',
+    phoneHelper: 'देश का कोड चुनें, फिर नंबर दर्ज करें।',
     evidenceFields: { title: 'शीर्षक', from: 'प्रेषक', link: 'लिंक', request: 'अनुरोध', tone: 'लहजा', 'reply-to': 'जवाब का पता' }
   };
   let language = 'en';
-  const text = (key, english) => language === 'hi' ? (UI()[key] || EXTRA[key] || english) : english;
+  const text = (key, english) => {
+    if (language !== 'hi') return english;
+    const translated = UI()[key] || EXTRA[key];
+    if (translated) return translated;
+    console.warn('Missing hi:', key);
+    return english;
+  };
 
   function localizeQuestion(question) {
     if (language !== 'hi') return question;
-    if (window.bankshieldGetQuizPoolId?.() !== 'default') return question;
-    const hi = (window.__HINDI_MAP || {})[question.id];
-    if (!hi) return question;
+    const isDefaultPool = window.bankshieldGetQuizPoolId?.() === 'default';
+    const hi = isDefaultPool ? ((window.__HINDI_MAP || {})[question.id] || {}) : {};
     const q = { ...question };
-    if (hi.topic_hi) q.topic = hi.topic_hi;
-    if (hi.formatLabel_hi) q.formatLabel = hi.formatLabel_hi;
-    if (hi.prompt_hi) q.prompt = hi.prompt_hi;
-    if (Array.isArray(hi.options_hi)) q.options = hi.options_hi;
-    if (Array.isArray(hi.left_hi)) q.left = hi.left_hi;
-    if (Array.isArray(hi.right_hi)) q.right = hi.right_hi;
-    if (hi.evidence_hi && q.evidence) q.evidence = hi.evidence_hi;
-    if (Array.isArray(hi.nodes_hi) && q.nodes) {
+    const source = { ...hi, ...question };
+    if (source.topic_hi) q.topic = source.topic_hi;
+    if (source.formatLabel_hi) q.formatLabel = source.formatLabel_hi;
+    if (source.prompt_hi) q.prompt = source.prompt_hi;
+    if (Array.isArray(source.options_hi) && source.options_hi.length === q.options?.length) q.options = source.options_hi;
+    if (Array.isArray(source.left_hi)) q.left = source.left_hi;
+    if (Array.isArray(source.right_hi)) q.right = source.right_hi;
+    if (source.evidence_hi && q.evidence) q.evidence = source.evidence_hi;
+    const nodesHi = source.nodes_hi || hi.nodes_hi;
+    if (Array.isArray(nodesHi) && q.nodes) {
       q.nodes = q.nodes.map(node => {
-        const translated = hi.nodes_hi.find(item => item.id === node.id);
+        const translated = nodesHi.find(item => item.id === node.id) || {};
         if (!translated) return node;
         return {
           ...node,
-          prompt: translated.prompt_hi || node.prompt,
+          prompt: translated.prompt_hi || node.prompt_hi || node.prompt,
           options: node.options.map((option, index) => ({
             ...option,
-            text: translated.options_hi?.[index]?.text_hi || option.text
+            text: translated.options_hi?.[index]?.text_hi || translated.options_hi?.[index] || option.text_hi || option.text
           }))
         };
       });
@@ -56,6 +73,7 @@
     const button = document.getElementById('lang-toggle');
     if (button) {
       button.textContent = isHindi ? 'English' : 'हिंदी';
+      button.lang = isHindi ? 'en' : 'hi';
       button.setAttribute('aria-label', isHindi ? 'Switch to English' : 'हिंदी में बदलें');
       button.title = isHindi ? 'Switch to English' : 'हिंदी में बदलें';
     }
@@ -73,7 +91,6 @@
       if (el) el.textContent = text(key, english);
     };
     set('.brand small', 'brandTagline', 'Staff security awareness');
-    set('.topnote', 'topbarNote', 'Internal employee assessment · Practice scenario');
     set('.hero h1', 'pageIntroTitle', 'Security awareness for front-line banking staff.');
     set('.hero p', 'pageIntroDesc', 'This assessment focuses on everyday decisions made by clerks and customer-facing branch staff: checking identity, protecting customer information, spotting suspicious messages, following compliance steps, and reporting concerns without disturbing evidence.');
     set('#setup-view .panel .kicker', 'setupKicker', 'Before you begin');
@@ -81,13 +98,24 @@
     const setupDesc = document.querySelector('#setup-view .panel .muted');
     if (setupDesc) setupDesc.textContent = text('setupDesc', 'All fields are required. Use your work details so the training administrator can identify your submission.');
     const labels = document.querySelectorAll('#profile-form label');
-    const labelKeys = ['lblFullName', 'lblDept', 'lblBranch', 'lblEmail'];
-    labels.forEach(el => { if (!el.dataset.english) el.dataset.english = el.textContent; });
-    labels.forEach((el, i) => { if (labelKeys[i]) el.textContent = text(labelKeys[i], el.dataset.english); });
+    const labelKeys = { 'full-name': 'lblFullName', department: 'lblDept', branch: 'lblBranch', email: 'lblEmail' };
+    labels.forEach(el => {
+      if (!el.dataset.english) el.dataset.english = el.textContent;
+      const key = labelKeys[el.htmlFor];
+      if (key) el.textContent = text(key, el.dataset.english);
+    });
     const placeholders = [['#full-name','phFullName'],['#department','phDept'],['#branch','phBranch'],['#email','phEmail']];
     placeholders.forEach(([selector,key]) => { const el=document.querySelector(selector); if(el){if(!el.dataset.english)el.dataset.english=el.placeholder;el.placeholder=isHindi?(UI()[key]||el.dataset.english):el.dataset.english;} });
     const foot = document.querySelector('#profile-form .formfoot .micro');
-    if (foot) foot.textContent = window.bankshieldHasTestCode?.() ? 'Your score and answers will not be shown when you finish.' : 'Open the secure test link provided by your administrator to load assessment details.';
+    if (foot) foot.textContent = window.bankshieldHasTestCode?.() ? text('footReady', 'Your answers and score will not be shown on this screen.') : text('footNoCode', 'Open the secure assessment link provided by your administrator to load the assessment.');
+    const ackText = document.getElementById('assessment-ack-text');
+    const dataUseLink = document.getElementById('data-use-link');
+    const dataUseTitle = document.getElementById('data-use-title');
+    const dataUseBody = document.getElementById('data-use-body');
+    if (ackText) ackText.textContent = text('assessmentAck', 'I confirm these details are accurate and that I am completing this assessment myself.');
+    if (dataUseLink) dataUseLink.textContent = text('dataUseLink', 'Read the data-use notice');
+    if (dataUseTitle) dataUseTitle.textContent = text('dataUseTitle', 'Data-use notice');
+    if (dataUseBody) dataUseBody.textContent = text('dataUseBody', 'Your name, work email, any requested details, and assessment responses are collected for assessment administration and reporting. Authorized administrators can review them.');
     const start = document.querySelector('#profile-form button[type="submit"]');
     if (start) start.textContent = text('startBtn', 'Start assessment →');
     set('#setup-view aside .sidecard .kicker', 'coverageTitle', 'Question categories');
@@ -95,7 +123,7 @@
     if (notice && !notice.dataset.english) notice.dataset.english = notice.innerHTML;
     if (notice) notice.innerHTML = isHindi ? (UI().noticeBox || notice.dataset.english) : notice.dataset.english;
     const footer = document.querySelector('#setup-view .footnote');
-    if (footer) footer.textContent = text('footnoteText', 'BankShield pilot · Candidate-facing screen does not display answers or scores.');
+    if (footer) footer.textContent = text('footnoteText', 'Privacy: answers and scores are not shown on this screen.');
 
     const quizKicker = document.querySelector('#quiz-view .quizhead .kicker');
     if (quizKicker) quizKicker.textContent = text('quizKicker', 'Assessment in progress');
@@ -110,7 +138,7 @@
     sideTexts.forEach(el=>{if(!el.dataset.english)el.dataset.english=el.textContent;});
     ['sidePProgress','sidePTimer','sidePPolicy'].forEach((key,i)=>{ if(sideTexts[i])sideTexts[i].textContent=text(key,sideTexts[i].dataset.english||sideTexts[i].textContent); });
     const timeLimitMinutes=window.bankshieldGetQuizSettings?.()?.timeLimitMinutes||15;
-    if(sideTexts[1])sideTexts[1].textContent=isHindi?sideTexts[1].textContent.replace(/15/g,String(timeLimitMinutes)):sideTexts[1].textContent.replace('15 minutes',`${timeLimitMinutes} minutes`);
+    if(sideTexts[1])sideTexts[1].textContent=sideTexts[1].textContent.replace('{minutes}',String(timeLimitMinutes)).replace('15 minutes',`${timeLimitMinutes} minutes`);
     const finish = document.querySelector('#finish-view');
     if (finish) {
       const kicker=finish.querySelector('.kicker'), title=finish.querySelector('h1'), panel=finish.querySelector('.endpanel');
@@ -126,6 +154,7 @@
       }
     }
     if (typeof renderTopics === 'function') renderTopics();
+    window.bankshieldRefreshCandidateFields?.();
     if (typeof state !== 'undefined' && state.questions.length && !document.getElementById('quiz-view').classList.contains('hidden')) renderQuestion();
   }
 

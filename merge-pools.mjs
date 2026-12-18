@@ -269,7 +269,7 @@ const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, Math.round(v)));
 const pick = (cli, fromFirst, dflt) => Number.isFinite(cli) ? cli : (Number.isFinite(fromFirst) ? fromFirst : dflt);
 const merged = {
   name: first.name.trim(),
-  questionCount: clamp(pick(opt.count, first.questionCount, 25), 5, Math.min(93, out.length)),
+  questionCount: clamp(pick(opt.count, first.questionCount, 25), 5, Math.min(2000, out.length)),
   timeLimitMinutes: clamp(pick(opt.time, first.timeLimitMinutes, 15), 1, 180),
   questions: out
 };

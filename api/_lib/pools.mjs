@@ -7,7 +7,7 @@ const PREFIX = 'bankshield/pools/';
 const DEFAULT_POOL_PATH = `${PREFIX}default.json`;
 const DEFAULT_POOL_DISABLED_PATH = `${PREFIX}default-disabled.json`;
 const TYPES = new Set(['single', 'multi', 'match', 'order', 'diff', 'tabletop', 'branch']);
-const MAX_QUESTIONS = 93;
+const MAX_QUESTIONS = 2000;
 
 const isText = value => typeof value === 'string' && value.trim().length > 0;
 const isIndex = (value, length) => Number.isInteger(value) && value >= 0 && value < length;

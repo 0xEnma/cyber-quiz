@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@vercel/blob": "^2.4.0",
+    "libphonenumber-js": "^1.13.19",
     "qrcode": "^1.5.4"
   },
   "engines": {
