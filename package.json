@@ -5,7 +5,7 @@
   "type": "module",
   "description": "BankShield bank employee security awareness quiz MVP",
   "scripts": {
-    "dev": "vercel dev",
+    "dev": "node local-preview.mjs",
     "preview": "node local-preview.mjs"
   },
   "dependencies": {

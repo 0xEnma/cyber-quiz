@@ -44,8 +44,11 @@ const loginFailures = new Map();
 const LOGIN_WINDOW_MS = 15 * 60 * 1000;
 const LOGIN_LIMIT = 5;
 let settings = { questionCount: 25, timeLimitMinutes: 15 };
-const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml' };
-const publicFiles = new Set(['BankShield_Frontline_Assessment.html', 'admin.html', 'admin-qr.js', 'admin-pools.js', 'language.js', 'lang_hi.js', 'QUESTION_POOL_AI_PROMPT.md']);
+const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon' };
+const publicFiles = new Set([
+  'BankShield_Frontline_Assessment.html', 'admin.html', 'admin-qr.js', 'admin-pools.js', 'language.js', 'lang_hi.js', 'QUESTION_POOL_AI_PROMPT.md', 'favicon.ico',
+  'assets/brand/logo.png', 'assets/brand/evalora-favicon.svg', 'assets/brand/evalora-favicon-16.png', 'assets/brand/evalora-favicon-32.png', 'assets/brand/evalora-favicon-48.png', 'assets/brand/evalora-favicon-180.png',
+]);
 
 function send(res, status, value, headers = {}) {
   const body = typeof value === 'string' ? value : JSON.stringify(value);
