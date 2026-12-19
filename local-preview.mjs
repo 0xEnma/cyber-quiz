@@ -45,10 +45,10 @@ const loginFailures = new Map();
 const LOGIN_WINDOW_MS = 15 * 60 * 1000;
 const LOGIN_LIMIT = 5;
 let settings = { questionCount: 25, timeLimitMinutes: 15 };
-const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon' };
+const mime = { '.woff2': 'font/woff2', '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon' };
 const publicFiles = new Set([
   'BankShield_Frontline_Assessment.html', 'admin.html', 'phone-lib.js', 'phone-countries.js', 'admin-qr.js', 'admin-pools.js', 'language.js', 'lang_hi.js', 'QUESTION_POOL_AI_PROMPT.md', 'favicon.ico',
-  'assets/brand/logo.png', 'assets/brand/evalora-favicon.svg', 'assets/brand/evalora-favicon-16.png', 'assets/brand/evalora-favicon-32.png', 'assets/brand/evalora-favicon-48.png', 'assets/brand/evalora-favicon-180.png',
+  'assets/portal.css', 'assets/sprite.js', 'assets/brand/logo.png', 'assets/brand/evalora-favicon.svg', 'assets/brand/evalora-favicon-16.png', 'assets/brand/evalora-favicon-32.png', 'assets/brand/evalora-favicon-48.png', 'assets/brand/evalora-favicon-180.png',
 ]);
 
 function send(res, status, value, headers = {}) {
@@ -186,7 +186,7 @@ const server = createServer(async (req, res) => {
       return send(res, 404, { error: 'API route not found.' });
     }
     const relativePath = path === '/' ? 'BankShield_Frontline_Assessment.html' : decodeURIComponent(path).replace(/^[/\\]+/, '');
-    if ((!publicFiles.has(relativePath) && !relativePath.startsWith('assets/icons/')) || relativePath.includes('..') || relativePath.includes('\\')) return send(res, 404, 'Not found');
+    if ((!publicFiles.has(relativePath) && !/^assets\/fonts\/(latin|devanagari)-(400|500|700)\.woff2$/.test(relativePath)) || relativePath.includes('..') || relativePath.includes('\\')) return send(res, 404, 'Not found');
     const filePath = resolve(root, relativePath);
     const data = await readFile(filePath);
     res.writeHead(200, {

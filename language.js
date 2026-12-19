@@ -72,7 +72,7 @@
     const isHindi = language === 'hi';
     const button = document.getElementById('lang-toggle');
     if (button) {
-      button.textContent = isHindi ? 'English' : 'हिंदी';
+      button.querySelector("span").textContent = isHindi ? 'English' : 'हिंदी';
       button.lang = isHindi ? 'en' : 'hi';
       button.setAttribute('aria-label', isHindi ? 'Switch to English' : 'हिंदी में बदलें');
       button.title = isHindi ? 'Switch to English' : 'हिंदी में बदलें';
@@ -117,7 +117,7 @@
     if (dataUseTitle) dataUseTitle.textContent = text('dataUseTitle', 'Data-use notice');
     if (dataUseBody) dataUseBody.textContent = text('dataUseBody', 'Your name, work email, any requested details, and assessment responses are collected for assessment administration and reporting. Authorized administrators can review them.');
     const start = document.querySelector('#profile-form button[type="submit"]');
-    if (start) start.textContent = text('startBtn', 'Start assessment →');
+    if (start) start.querySelector('span').textContent = text('startBtn', 'Start assessment →');
     set('#setup-view aside .sidecard .kicker', 'coverageTitle', 'Question categories');
     const notice = document.querySelector('#setup-view aside .notice');
     if (notice && !notice.dataset.english) notice.dataset.english = notice.innerHTML;
@@ -129,7 +129,7 @@
     if (quizKicker) quizKicker.textContent = text('quizKicker', 'Assessment in progress');
     const quizTitle = document.querySelector('#quiz-view .quizhead h2');
     if (quizTitle) quizTitle.textContent = text('quizTitle', 'Security awareness check');
-    const navNote = document.querySelector('#quiz-view .quizhead .micro');
+    const navNote = document.querySelector('#nav-note');
     if (navNote) navNote.textContent = text('navNote', 'Your answer is saved when you select “Continue”. You cannot return to previous questions.');
     const sideTitles = document.querySelectorAll('#quiz-view .sidepad h3');
     sideTitles.forEach(el=>{if(!el.dataset.english)el.dataset.english=el.textContent;});
@@ -153,6 +153,7 @@
         message.textContent=timedOut?text('finishMsgTimeout',english):failed?text('finishMsgError',english):text('finishMsgSuccess',english);
       }
     }
+    if (typeof drawTimer === 'function' && document.querySelector('#quiz-view:not(.hidden)')) drawTimer();
     if (typeof renderTopics === 'function') renderTopics();
     window.bankshieldRefreshCandidateFields?.();
     if (typeof state !== 'undefined' && state.questions.length && !document.getElementById('quiz-view').classList.contains('hidden')) renderQuestion();

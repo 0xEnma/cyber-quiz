@@ -1,3 +1,26 @@
-.vercel
-.env*
+# Dependencies, local tooling and deployment configuration
 node_modules/
+.vercel/
+/.tools/
+.env*
+!.env.example
+
+# Local records and exported assessment results
+/data/
+/BankShield_Results_and_Question_Pool.xlsx
+
+# Generated audit evidence (keep the design changelog)
+/design-audit/**/*.png
+/design-audit/detector-*.txt
+/playwright-report/
+/test-results/
+/coverage/
+
+# Local logs, caches and editor files
+*.log
+.cache/
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
